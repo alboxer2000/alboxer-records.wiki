@@ -1,1 +1,1 @@
-https://github.com/alboxer2000/alboxer-records/wiki/Errors
+Go here for errors: https://github.com/alboxer2000/alboxer-records/wiki/Errors
