@@ -1,0 +1,1 @@
+If you're searching for errors, go [here.](https://github.com/alboxer2000/alboxer-records/wiki/Errors)
