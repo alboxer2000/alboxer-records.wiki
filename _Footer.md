@@ -1,0 +1,1 @@
+https://github.com/alboxer2000/alboxer-records/wiki/Errors
