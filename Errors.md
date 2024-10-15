@@ -5,3 +5,6 @@ This means that the project could not find what you were searching for, for exam
 
 # E02
 You really tried inserting 5 and seeing what happened, right?
+
+# E03
+You're not connected to Wi-Fi.
